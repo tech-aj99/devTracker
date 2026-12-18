@@ -180,6 +180,9 @@ Task assignees must be active members of the task's project. Task operations req
 
 ## Screenshots & Demonstration
 
+### Short Demonstration Video
+[Watch Short Demonstration](docs/screenshots/short-demonstration.mp4)
+
 ### Admin Dashboard
 ![Admin Dashboard](docs/screenshots/admin-dashboard.png)
 
